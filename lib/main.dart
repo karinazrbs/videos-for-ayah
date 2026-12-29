@@ -23,7 +23,7 @@ class VideosForAyahApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF4568D4)),
         scaffoldBackgroundColor: const Color(0xFFF7F8FC),
         appBarTheme: const AppBarTheme(backgroundColor: Color(0xFFF7F8FC)),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 0,
           color: Colors.white,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
