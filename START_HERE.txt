@@ -1,0 +1,22 @@
+VIDEOS FOR AYAH - START HERE
+
+I have prepared the first source-code version of your app.
+
+IMPORTANT:
+This ZIP is the app project, not yet an installable APK. It currently downloads direct media-file URLs (such as authorised .mp4 or .mp3 links). It does not yet extract media from ordinary webpages, run downloads after the app is closed, choose 4K streams, or convert video to MP3.
+
+To build it on your Windows computer:
+1. Install Flutter: https://docs.flutter.dev/install
+2. Install Android Studio: https://developer.android.com/studio
+3. Install Visual Studio with the 'Desktop development with C++' workload for Windows builds.
+4. Open PowerShell in this folder.
+5. Run:
+   flutter doctor
+   flutter create --platforms=android,windows .
+   flutter pub get
+6. Test:
+   flutter run -d windows
+7. Build Android APK:
+   flutter build apk --release
+
+See README.md for the complete instructions and limitations.
